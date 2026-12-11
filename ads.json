@@ -1,21 +1,12 @@
 {
   "ads": [
     {
-      "id": "test-banner-001",
+      "id": "sidebar-banner-001",
       "kind": "banner",
-      "title": "بنر تست",
-      "body": "این بنر پایین صفحه شروع دانلود است.",
-      "image_url": "",
-      "link": "https://t.me/viraj_editor",
-      "active": true
-    },
-    {
-      "id": "test-popup-001",
-      "kind": "popup",
-      "title": "پاپ‌آپ تست",
-      "body": "حداکثر ۲ بار در ۲۴ ساعت و فقط بار اول برای این کمپین.",
-      "image_url": "",
-      "link": "https://t.me/viraj_editor",
+      "title": "",
+      "body": "",
+      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner.png",
+      "link": "https://example.com/page-you-want",
       "active": true
     }
   ]
