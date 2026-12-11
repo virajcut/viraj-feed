@@ -12,3 +12,17 @@
     }
   ]
 }
+{
+  "messages": [
+    {
+      "id": "welcome-viraj-002",
+      "title": "به Viraj Downloader خوش آمدید",
+      "body": "متن پیام...",
+      "type": "info",
+      "link": "",
+      "priority": 100,
+      "notify": true,
+      "created_at": "2026-12-11"
+    }
+  ]
+}
