@@ -5,7 +5,7 @@
       "kind": "banner",
       "title": "تبلیغ ۱",
       "body": "",
-      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner1.png",
+      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner1.webp",
       "link": "https://youtu.be/y7YfWFRhEmw?si=sxBVrNOzBsFlIWek",
       "active": true
     },
@@ -14,7 +14,7 @@
       "kind": "banner",
       "title": "تبلیغ ۲",
       "body": "",
-      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner2.png",
+      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner2.webp",
       "link": "https://t.me/virajeditor",
       "active": true
     },
@@ -23,7 +23,7 @@
       "kind": "banner",
       "title": "تبلیغ ۳",
       "body": "",
-      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner3.png",
+      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner3.webp",
       "link": "https://t.me/viraj_studio",
       "active": true
     }
