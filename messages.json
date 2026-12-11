@@ -11,21 +11,11 @@
       "created_at": "2026-12-11"
     },
     {
-      "id": "welcome-viraj-002",
-      "title": "پیام دوم",
-      "body": "متن پیام دوم...",
+      "id": "test-notify-004",
+      "title": "دریافت آپدیت",
+      "body": "با عضو شدن در چنل تلگرام آپدیت نسخه رسمی نرم افزار رو دانلود و نصب کنید.",
       "type": "info",
-      "link": "",
-      "priority": 90,
-      "notify": true,
-      "created_at": "2026-12-11"
-    },
-    {
-      "id": "test-notify-003",
-      "title": "پیام تست اعلان",
-      "body": "اگر این را می‌بینی، بخش پیام‌ها درست کار می‌کند.\nبا باز کردن این پیام، عدد قرمز منو یکی کم می‌شود.",
-      "type": "info",
-      "link": "",
+      "link": "https://t.me/viraj_studio",
       "priority": 80,
       "notify": true,
       "created_at": "2026-12-11"
