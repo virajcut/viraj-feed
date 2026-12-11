@@ -10,15 +10,5 @@
       "notify": true,
       "created_at": "2026-12-11"
     },
-    {
-      "id": "test-notify-004",
-      "title": "دریافت آپدیت",
-      "body": "با عضو شدن در چنل تلگرام آپدیت نسخه رسمی نرم افزار رو دانلود و نصب کنید.",
-      "type": "info",
-      "link": "https://t.me/viraj_studio",
-      "priority": 80,
-      "notify": true,
-      "created_at": "2026-12-11"
-    }
   ]
 }
