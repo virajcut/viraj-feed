@@ -1,3 +1,14 @@
 {
-  "messages": []
+  "messages": [
+    {
+      "id": "test-msg-001",
+      "title": "پیام تست",
+      "body": "اگر این متن را در بخش پیام‌ها می‌بینی، feed درست کار می‌کند.",
+      "type": "info",
+      "link": "https://github.com/virajcut/viraj-feed",
+      "priority": 5,
+      "notify": false,
+      "created_at": "2026-12-11"
+    }
+  ]
 }
