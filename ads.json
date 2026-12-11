@@ -3,10 +3,28 @@
     {
       "id": "sidebar-banner-001",
       "kind": "banner",
-      "title": "",
+      "title": "تبلیغ ۱",
       "body": "",
-      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner.png",
+      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner1.png",
       "link": "https://youtu.be/y7YfWFRhEmw?si=sxBVrNOzBsFlIWek",
+      "active": true
+    },
+    {
+      "id": "sidebar-banner-002",
+      "kind": "banner",
+      "title": "تبلیغ ۲",
+      "body": "",
+      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner2.png",
+      "link": "https://SITE-YOU-WANT.com",
+      "active": true
+    },
+    {
+      "id": "sidebar-banner-003",
+      "kind": "banner",
+      "title": "تبلیغ ۳",
+      "body": "",
+      "image_url": "https://raw.githubusercontent.com/virajcut/viraj-feed/main/banner3.gif",
+      "link": "https://t.me/your_channel",
       "active": true
     }
   ]
