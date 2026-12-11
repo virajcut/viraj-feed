@@ -9,18 +9,14 @@
       "priority": 100,
       "notify": true,
       "created_at": "2026-12-11"
-    }
-  ]
-}
-{
-  "messages": [
+    },
     {
       "id": "welcome-viraj-002",
-      "title": "به Viraj Downloader خوش آمدید",
-      "body": "متن پیام...",
+      "title": "پیام دوم",
+      "body": "متن پیام دوم...",
       "type": "info",
       "link": "",
-      "priority": 100,
+      "priority": 90,
       "notify": true,
       "created_at": "2026-12-11"
     }
